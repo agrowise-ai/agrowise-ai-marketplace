@@ -1,8 +1,8 @@
 # Agrowise AI Marketplace
 
-A plugin marketplace for **Agrowise** Claude Code and Codex plugins.
-
-This repo hosts the marketplace manifest and (eventually) the plugin sources that power Agrowise's internal Claude Code / Codex tooling — reusable skills, agents, and workflows shared across Agrowise projects.
+The public plugin marketplace for **Agrowise**: Claude Code and Codex plugins
+that connect your AI assistant to Agrowise's curated, cited agricultural
+research.
 
 ## Structure
 
@@ -12,12 +12,15 @@ This repo hosts the marketplace manifest and (eventually) the plugin sources tha
 ## Adding this marketplace to Claude Code
 
 ```
-/plugin marketplace add ebizuwo/agrowise-ai-marketplace
+/plugin marketplace add agrowise-ai/agrowise-ai-marketplace
 ```
 
 Then browse and install plugins with `/plugin install <plugin-name>@agrowise-ai-marketplace`.
 
 ## Adding a new plugin
+
+Everything here is public. Only add plugins meant for Agrowise customers;
+internal company plugins do not belong here.
 
 1. Create a new directory under `plugins/<plugin-name>/`.
 2. Add the plugin's manifest and skill/agent/command files.
@@ -26,4 +29,4 @@ Then browse and install plugins with `/plugin install <plugin-name>@agrowise-ai-
 
 ## Status
 
-Early scaffold — no plugins published yet.
+No plugins published yet.
