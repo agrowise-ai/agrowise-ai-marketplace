@@ -2,17 +2,11 @@
   "name": "agrowise-ai-marketplace",
   "owner": {
     "name": "Agrowise",
-    "url": "https://github.com/ebizuwo"
+    "url": "https://github.com/agrowise-ai"
   },
   "metadata": {
-    "description": "Plugin marketplace for Agrowise Claude Code and Codex plugins.",
+    "description": "Public Agrowise plugins for Claude Code and Codex: connect your AI assistant to Agrowise's cited agricultural research.",
     "version": "0.1.0"
   },
-  "plugins": [
-    {
-      "name": "agrowise-marketing",
-      "source": "./plugins/agrowise-marketing",
-      "description": "AgroWise brand + marketing automation: the brand canon as a loadable lens, plus workflows to evolve the positioning and produce on-brand, source-grounded content."
-    }
-  ]
+  "plugins": []
 }
